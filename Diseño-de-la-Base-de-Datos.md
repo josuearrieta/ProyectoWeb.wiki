@@ -1,0 +1,1 @@
+Se tiene el siguiente diseño más actualizado de la base de datos. Se utilizará el motor de MySQL:
