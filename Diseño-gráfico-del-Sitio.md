@@ -51,7 +51,9 @@ Sin embargo, se tendra en cuenta los colores que se presentan en los iconos y en
 
 ##Letras
 
-No se ha llegado a un convenio de estilo de letras por parte de la empresa, incluyendo el logo; por lo tanto se utilizara por el momento lo que sea pertinente para un buen diseño de la pagina.
+No se ha llegado a un convenio de estilo de letras por parte de la empresa, incluyendo el logo; por lo tanto se utilizara por el momento lo que sea pertinente para un buen diseño de la pagina. Sin embargo, en ciertas partes de la pagina, en especifico sobre los comentarios y resultados de la busqueda, se planea implementar un scrollbar de manera vertical con el fin de que se ingresen "x" cantidad de comentarios o resultados sin que afecten de manera visual la pagina. 
+
+Ademas, en valores donde el usuario deba ingresar datos, se utilizara un "*" junto al nombre del campo el cual simbolizara que el campo es estrictamente necesario que se llene para continuar. 
 
 #MockUps
 
