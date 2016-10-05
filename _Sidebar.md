@@ -1,6 +1,7 @@
 **Wiki**
 
 * [Home](https://github.com/bloed/PoryectoWeb/wiki)
+* [Minutas](https://github.com/bloed/PoryectoWeb/wiki/Minutas)
 
 **Diseño**
 
